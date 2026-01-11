@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<form id="jobForm"
+      action="/submit"
+      method="POST"
+      enctype="multipart/form-data"
+      novalidate>
+
+<!-- ================================================= PAGE 1 ================================================= -->
+<div class="a4">
+
+  <!-- HEADER -->
+  <table class="header-table">
+    <tr>
+      <td class="logo-cell">
+        <img class="logo" src="logo.png" alt="Logo">
+      </td>
+
+      <td class="company-cell">
+        <h1>7S IQ PRIVATE LIMITED</h1>
+        <h2 class="title">Application Form</h2>
+      </td>
+
+      <td class="photo-cell">
+  <div class="photo-upload">
+    <div class="photo-box">
+      Photo
+    </div>
+    <input type="file" name="photo" accept="image/*" required>
+  </div>
+</td>
+
+    </tr>
+  </table>
+
+  <!-- DATE / POSITION / EMP TYPE -->
+  <table class="table">
+    <tr>
+      <td style="width:25%">
+        <label>Date of Application</label> 
+        <input type="date" name="applicationDate" required>
+      </td>
+
+      <td style="width:25%">
+        <label>Position</label>
+        <input type="text" name="position" placeholder="Enter position applied for" required>
+      </td>
+
+      <td style="width:50%">
+        Employment Type
+        <div class="radio-row">
+          <label><input type="radio" name="empType" value="Full-Time" required> Full-Time</label>
+          <label><input type="radio" name="empType" value="Course"> Course</label>
+          <label><input type="radio" name="empType" value="Intern"> Intern</label>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- PERSONAL INFORMATION -->
+  <h3>Personal Information</h3>
+  <table class="table">
+    <tr>
+      <td colspan="3">
+        Full Name
+        <input name="fullName" placeholder="Enter your full name" required>
+      </td>
+      <td>
+        Nationality
+        <input name="nationality" placeholder="Enter nationality">
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="4">
+        Address
+        <textarea name="address" placeholder="Enter full address" required></textarea>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Phone
+        <input name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+      </td>
+      <td>
+        Email
+        <input type="email" name="email" placeholder="example@email.com" required>
+      </td>
+      <td colspan="2">
+        Date of Birth
+        <input type="date" name="dob" required>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Blood Group
+        <input name="bloodGroup" placeholder="Eg: O+">
+      </td>
+      <td colspan="2">
+        Years of Work
+        <input name="experience" placeholder="Total years of experience">
+      </td>
+      <td>
+        Aadhar No
+        <input name="aadhar" placeholder="12-digit Aadhar number" pattern="[0-9]{12}" required>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="4">
+        Marital Status
+        <div class="radio-row">
+          <label><input type="radio" name="marital" value="Single" required> Single</label>
+          <label><input type="radio" name="marital" value="Married"> Married</label>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- EDUCATIONAL BACKGROUND -->
+  <h3>Educational Background</h3>
+  <table class="table center">
+    <tr>
+      <th>Degree / Course</th>
+      <th>University / Institute</th>
+      <th>Year</th>
+      <th>Grade</th>
+      <th>City</th>
+    </tr>
+    <tr>
+      <td><input name="eduDegree1" placeholder="Degree / Course" required></td>
+      <td><input name="eduInstitute1" placeholder="University / Institute" required></td>
+      <td><input name="eduYear1" placeholder="Year" required></td>
+      <td><input name="eduGrade1" placeholder="Grade" required></td>
+      <td><input name="eduCity1" placeholder="City" required></td>
+    </tr>
+    <tr>
+      <td><input name="eduDegree2" placeholder="Degree / Course"></td>
+      <td><input name="eduInstitute2" placeholder="University / Institute"></td>
+      <td><input name="eduYear2" placeholder="Year"></td>
+      <td><input name="eduGrade2" placeholder="Grade"></td>
+      <td><input name="eduCity2" placeholder="City"></td>
+    </tr>
+    <tr>
+      <td><input name="eduDegree3" placeholder="Degree / Course"></td>
+      <td><input name="eduInstitute3" placeholder="University / Institute"></td>
+      <td><input name="eduYear3" placeholder="Year"></td>
+      <td><input name="eduGrade3" placeholder="Grade"></td>
+      <td><input name="eduCity3" placeholder="City"></td>
+    </tr>
+  </table>
+
+  <!-- EMPLOYMENT HISTORY -->
+  <h3>Employment History</h3>
+  <table class="table center">
+    <tr>
+      <th>Company</th>
+      <th>Position</th>
+      <th>Year</th>
+      <th>Reason for Leaving</th>
+    </tr>
+    <tr>
+      <td><input name="empCompany1" placeholder="Company name"></td>
+      <td><input name="empPosition1" placeholder="Position held"></td>
+      <td><input name="empYear1" placeholder="Year"></td>
+      <td><input name="empReason1" placeholder="Reason for leaving"></td>
+    </tr>
+    <tr>
+      <td><input name="empCompany2" placeholder="Company name"></td>
+      <td><input name="empPosition2" placeholder="Position held"></td>
+      <td><input name="empYear2" placeholder="Year"></td>
+      <td><input name="empReason2" placeholder="Reason for leaving"></td>
+    </tr>
+  </table>
+
+  <!-- SKILLS -->
+  <h3>Skills & Training</h3>
+  <table class="table center">
+    <tr>
+      <th>Skill / Training / Achievement(s)</th>
+      <th>Level</th>
+      <th>Year</th>
+      <th>Institute</th>
+    </tr>
+    <tr>
+      <td><input name="skill1" placeholder="Skill / Training"></td>
+      <td><input name="level1" placeholder="Beginner / Intermediate / Expert"></td>
+      <td><input name="skillYear1" placeholder="Year"></td>
+      <td><input name="skillInstitute1" placeholder="Institute"></td>
+    </tr>
+    <tr>
+      <td><input name="skill2" placeholder="Skill / Training"></td>
+      <td><input name="level2" placeholder="Beginner / Intermediate / Expert"></td>
+      <td><input name="skillYear2" placeholder="Year"></td>
+      <td><input name="skillInstitute2" placeholder="Institute"></td>
+    </tr>
+  </table>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Attach your resume and portfolio to this job application form.<br>
+    Send it via email or hand it over to the Human Resource Office at No 20,
+    6<sup>th</sup> school street, Jafferkhanpet, Chennai-600083<br>
+    +91 7397593704 | info@7siq.com | www.7siq.com
+  </div>
+
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================= PAGE 2 ================================================= -->
+<div class="a4">
+
+  <!-- HEADER PAGE 2 -->
+  <table class="header-table">
+    <tr>
+      <td></td>
+      <td class="company-cell">
+        <h1>7S IQ PRIVATE LIMITED</h1>
+        <h2 class="title">Application Form</h2>
+      </td>
+      <td class="logo-cell" style="text-align:right">
+        <img class="logo" src="logo.png" alt="Logo">
+      </td>
+    </tr>
+  </table>
+
+  <!-- FAMILY DETAILS -->
+  <h3>Family Details</h3>
+  <table class="table center">
+    <tr><th>Name</th><th>Relationship</th><th>Occupation</th></tr>
+    <tr>
+      <td><input name="familyName1" placeholder="Name"></td>
+      <td><input name="familyRelation1" placeholder="Relationship"></td>
+      <td><input name="familyOccupation1" placeholder="Occupation"></td>
+    </tr>
+    <tr>
+      <td><input name="familyName2" placeholder="Name"></td>
+      <td><input name="familyRelation2" placeholder="Relationship"></td>
+      <td><input name="familyOccupation2" placeholder="Occupation"></td>
+    </tr>
+  </table>
+
+  <!-- EMERGENCY CONTACT -->
+  <h3>Emergency Contact</h3>
+  <table class="table center">
+    <tr>
+      <th>Name</th>
+      <th>Relationship</th>
+      <th>Occupation</th>
+      <th>Qualification</th>
+      <th>City</th>
+    </tr>
+    <tr>
+      <td><input name="emName1" placeholder="Name"></td>
+      <td><input name="emRelation1" placeholder="Relationship"></td>
+      <td><input name="emOccupation1" placeholder="Occupation"></td>
+      <td><input name="emQualification1" placeholder="Qualification"></td>
+      <td><input name="emCity1" placeholder="City"></td>
+    </tr>
+    <tr>
+      <td><input name="emName2" placeholder="Name"></td>
+      <td><input name="emRelation2" placeholder="Relationship"></td>
+      <td><input name="emOccupation2" placeholder="Occupation"></td>
+      <td><input name="emQualification2" placeholder="Qualification"></td>
+      <td><input name="emCity2" placeholder="City"></td>
+    </tr>
+  </table>
+
+  <!-- JOINING DETAILS -->
+  <h3>Joining Details</h3>
+  <table class="table">
+    <tr><td>Joining Date</td><td><input type="date" name="joiningDate"></td></tr>
+    <tr><td>Fees</td><td><input name="fees" placeholder="Fees amount"></td></tr>
+    <tr><td>First Installment Date</td><td><input type="date" name="installment1"></td></tr>
+    <tr><td>Second Installment Date</td><td><input type="date" name="installment2"></td></tr>
+    <tr><td>Third Installment Date</td><td><input type="date" name="installment3"></td></tr>
+  </table>
+
+  <!-- OFFICE USE -->
+  <h3>Office Use</h3>
+  <table class="table">
+    <tr><td>Company Name</td><td><input name="companyName" placeholder="Company name"></td></tr>
+    <tr><td>Receiving Person</td><td><input name="receivingPerson" placeholder="Receiving person name"></td></tr>
+    <tr><td>Receiving Person Signature</td><td><input placeholder="Signature"></td></tr>
+    <tr><td>HR Name & Signature</td><td><input placeholder="HR name & signature"></td></tr>
+  </table>
+
+  <!-- BANK DETAILS -->
+  <h3>Bank Details</h3>
+  <table class="table">
+    <tr><td>Bank Name</td><td><input name="bankName" placeholder="Bank name"></td></tr>
+    <tr><td>IFSC Code</td><td><input name="ifsc" placeholder="IFSC code"></td></tr>
+    <tr><td>Branch</td><td><input name="branch" placeholder="Branch name"></td></tr>
+    <tr><td>Account No</td><td><input name="accountNo" placeholder="Account number"></td></tr>
+  </table>
+
+  <!-- RESUME -->
+  <div class="resume-note">
+    <p>Upload Resume (PDF only)</p>
+    <input type="file" name="resume" accept="application/pdf" required>
+  </div>
+
+  <!-- SUBMIT -->
+  <div class="submit-wrapper">
+    <button type="submit">Submit Application</button>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Attach your resume and portfolio to this job application form.<br>
+    Send it via email or hand it over to the Human Resource Office at No 20,
+    6<sup>th</sup> school street, Jafferkhanpet, Chennai-600083<br>
+    +91 7397593704 | info@7siq.com | www.7siq.com
+  </div>
+
+</div>
+
+</form>
+</body>
+</html>
+

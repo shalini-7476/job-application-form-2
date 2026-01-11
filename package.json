@@ -1,0 +1,19 @@
+{
+  "name": "job-application",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.21.0",
+    "multer": "^2.0.2",
+    "pdfkit": "^0.17.2",
+    "puppeteer": "^24.34.0"
+  }
+}
